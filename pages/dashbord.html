@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | NOVA</title>
+  <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <nav class="navbar navbar-expand-lg bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="dashbord.html">NOVA</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavigation">
+        <div class="navbar-nav ms-auto align-items-lg-center">
+          <a class="nav-link active" aria-current="page" href="dashbord.html">Dashboard</a>
+          <a class="nav-link" href="profile.html">Mon profil</a>
+          <a class="nav-link fw-semibold text-primary" href="profile.html">Kevin K.</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <header class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-4">
+      <div>
+        <p class="text-uppercase text-secondary small fw-semibold mb-2">Ton espace d’apprentissage</p>
+        <h1 class="h2 fw-bold mb-2">Bonjour Kevin 👋</h1>
+        <p class="text-secondary mb-0">Voici ce qui t’attend aujourd’hui.</p>
+      </div>
+      <span class="badge rounded-pill text-bg-warning align-self-md-center p-2">7 jours de suite</span>
+    </header>
+
+    <section class="row g-4 mb-5" aria-label="Ton programme et ta progression">
+      <div class="col-lg-7">
+        <article class="card bg-primary text-white border-0 shadow-sm h-100">
+          <div class="card-body p-4">
+            <div class="d-flex justify-content-between align-items-start gap-3 mb-4">
+              <div>
+                <p class="text-uppercase small fw-semibold text-white-50 mb-2">Objectif du jour</p>
+                <h2 class="h4 fw-bold mb-0">Un petit pas, chaque jour.</h2>
+              </div>
+              <span class="badge rounded-pill text-bg-light">15 min</span>
+            </div>
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <span class="badge rounded-3 text-bg-light text-primary fs-5 p-3" aria-hidden="true">∑</span>
+              <div>
+                <p class="fw-semibold mb-1">Mathématiques</p>
+                <p class="text-white-50 mb-0">Équations du second degré</p>
+              </div>
+            </div>
+            <button class="btn btn-light text-primary fw-semibold" type="button">Continuer <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+      </div>
+      <div class="col-lg-5">
+        <article class="card border-0 shadow-sm h-100">
+          <div class="card-body p-4">
+            <p class="text-uppercase text-secondary small fw-semibold mb-2">Progression</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <h2 class="h4 fw-bold mb-0">Cette semaine</h2>
+              <span class="fs-2 fw-bold text-primary">78%</span>
+            </div>
+            <div class="progress my-4" role="progressbar" aria-label="Progression de la semaine" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar bg-success w-75"></div>
+            </div>
+            <p class="text-secondary small mb-0"><span class="text-success fw-semibold">+24 %</span> par rapport à la semaine dernière.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="courses-title">
+      <div class="d-flex justify-content-between align-items-end gap-3 mb-3">
+        <div>
+          <p class="text-uppercase text-secondary small fw-semibold mb-2">Reprends là où tu en étais</p>
+          <h2 id="courses-title" class="h3 fw-bold mb-0">Continuer ton apprentissage</h2>
+        </div>
+      </div>
+
+      <div id="coursesCarousel" class="carousel slide carousel-dark" data-bs-ride="false">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="px-5 py-2">
+              <article class="card border-0 shadow-sm">
+                <div class="card-body p-4">
+                  <div class="row align-items-center g-3">
+                    <div class="col-auto">
+                      <span class="badge rounded-3 text-bg-primary fs-5 p-3" aria-hidden="true">&lt;/&gt;</span>
+                    </div>
+                    <div class="col">
+                      <p class="text-uppercase text-secondary small fw-semibold mb-1">Informatique</p>
+                      <h3 class="h5 fw-bold mb-2">HTML &amp; CSS</h3>
+                      <div class="progress" role="progressbar" aria-label="Progression HTML et CSS" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar w-75"></div>
+                      </div>
+                    </div>
+                    <div class="col-md-auto">
+                      <span class="fw-semibold me-3">80%</span>
+                      <button class="btn btn-primary" type="button">Continuer</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="px-5 py-2">
+              <article class="card border-0 shadow-sm">
+                <div class="card-body p-4">
+                  <div class="row align-items-center g-3">
+                    <div class="col-auto">
+                      <span class="badge rounded-3 text-bg-info fs-5 p-3" aria-hidden="true">Aa</span>
+                    </div>
+                    <div class="col">
+                      <p class="text-uppercase text-secondary small fw-semibold mb-1">Langues</p>
+                      <h3 class="h5 fw-bold mb-2">Anglais</h3>
+                      <div class="progress" role="progressbar" aria-label="Progression en anglais" aria-valuenow="62" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar bg-info w-50"></div>
+                      </div>
+                    </div>
+                    <div class="col-md-auto">
+                      <span class="fw-semibold me-3">62%</span>
+                      <button class="btn btn-primary" type="button">Continuer</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="px-5 py-2">
+              <article class="card border-0 shadow-sm">
+                <div class="card-body p-4">
+                  <div class="row align-items-center g-3">
+                    <div class="col-auto">
+                      <span class="badge rounded-3 text-bg-success fs-5 p-3" aria-hidden="true">€</span>
+                    </div>
+                    <div class="col">
+                      <p class="text-uppercase text-secondary small fw-semibold mb-1">Vie pratique</p>
+                      <h3 class="h5 fw-bold mb-2">Finance</h3>
+                      <div class="progress" role="progressbar" aria-label="Progression en finance" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar bg-success w-50"></div>
+                      </div>
+                    </div>
+                    <div class="col-md-auto">
+                      <span class="fw-semibold me-3">45%</span>
+                      <button class="btn btn-primary" type="button">Continuer</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#coursesCarousel" data-bs-slide="prev" aria-label="Cours précédent">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#coursesCarousel" data-bs-slide="next" aria-label="Cours suivant">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
